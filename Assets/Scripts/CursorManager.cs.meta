@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 4e3371ff184f2444c9ea599f432afa4a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - normalCursor: {fileID: 2800000, guid: 9d5f0a4b466ac924a9910e89327042c7, type: 3}
+  - handCursor: {fileID: 2800000, guid: 9d5f0a4b466ac924a9910e89327042c7, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
